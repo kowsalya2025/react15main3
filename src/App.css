@@ -1,0 +1,18 @@
+.app {
+  text-align: center;
+  font-family: sans-serif;
+  margin-top: 50px;
+}
+
+.weather-search select,
+.weather-search button {
+  margin: 5px;
+  padding: 5px 10px;
+  font-size: 16px;
+}
+
+.weather-display {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
